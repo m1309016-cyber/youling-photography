@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品分類｜幽靈小攝影</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- 網站樣式（和首頁共用） -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="portfolio">
+
+  <!-- ===== 導覽列 ===== -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <img src="" alt="幽靈小攝影 Logo">
+      <span class="logo-text">幽靈小攝影<small>Ghost Photography</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">首頁</a>
+      <a href="index.html#tips">拍照技巧</a>
+      <a href="portfolio.html" aria-current="page">分類</a>
+      <a href="index.html#about">關於</a>
+    </div>
+  </nav>
+
+  <!-- ===== 頁首標語 ===== -->
+  <header class="hero">
+    <div class="eyebrow">Categories</div>
+    <h1>作品分類</h1>
+    <div class="divider"></div>
+    <p>依活動或 Coser 篩選作品</p>
+  </header>
+
+  <!-- ===== 篩選按鈕（由 portfolio.js 依照片資料自動產生） ===== -->
+  <section class="filters" aria-label="作品篩選">
+    <div class="filter-row">
+      <div class="filter-label" id="eventLabel">活動</div>
+      <div class="filter-chips" id="eventFilters" role="group" aria-labelledby="eventLabel"></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label" id="coserLabel">Coser</div>
+      <div class="filter-chips" id="coserFilters" role="group" aria-labelledby="coserLabel"></div>
+    </div>
+    <p class="result-count" id="resultCount" aria-live="polite"></p>
+  </section>
+
+  <p class="empty-state" id="emptyState" hidden>沒有符合條件的作品</p>
+
+  <!-- ===== 相片牆（照片由 JavaScript 自動產生） ===== -->
+  <main id="gallery" class="gallery"></main>
+
+  <footer>
+    © <span id="year"></span> 幽靈小攝影 · 照片版權歸攝影師與 Coser 所有，請勿未經同意轉載
+  </footer>
+
+  <!-- ===== 燈箱 ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="關閉">&times;</button>
+    <button class="lb-btn lb-prev"  id="lbPrev"  aria-label="上一則作品">&#8249;</button>
+    <div class="lb-stage" id="lbStage">
+      <img class="lightbox-img" id="lbImg" src="" alt="">
+      <button class="lb-slide lb-slide-prev" id="lbSlidePrev" aria-label="這則的上一張">&#8249;</button>
+      <button class="lb-slide lb-slide-next" id="lbSlideNext" aria-label="這則的下一張">&#8250;</button>
+    </div>
+    <div class="lb-dots" id="lbDots"></div>
+    <div class="lightbox-caption">
+      <div id="lbTitle"></div>
+      <div><a class="lb-coser" id="lbCoser" target="_blank" rel="noopener noreferrer"></a></div>
+      <div class="by" id="lbBy"></div>
+      <div class="count" id="lbCount"></div>
+    </div>
+    <button class="lb-btn lb-next"  id="lbNext"  aria-label="下一則作品">&#8250;</button>
+  </div>
+
+  <!-- 照片資料 → 網站功能 → 分類篩選（順序不能換） -->
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>

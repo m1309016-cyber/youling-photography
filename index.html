@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>幽靈小攝影｜Cosplay 作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- 網站樣式 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== 導覽列 ===== -->
+  <nav class="navbar">
+    <a href="#" class="logo">
+      <!-- 想換成圖片 Logo：把 src="" 改成圖片路徑，例如 src="images/logo.png"
+           若只想顯示圖片、不顯示文字，可刪掉下面那行 <span>。 -->
+      <img src="" alt="幽靈小攝影 Logo">
+      <span class="logo-text">幽靈小攝影<small>Ghost Photography</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#tips" id="navTips">拍照技巧</a>
+      <a href="#gallery">作品</a>
+      <a href="portfolio.html">分類</a>
+      <a href="#about">關於</a>
+    </div>
+  </nav>
+
+  <!-- ===== 首頁畫面（點「拍照技巧」時會先藏起來） ===== -->
+  <div id="homeView">
+
+  <!-- ===== 頁首標語 ===== -->
+  <header class="hero">
+    <div class="eyebrow">Cosplay</div>
+    <h1>Portfolio</h1>
+    <div class="divider"></div>
+    <p>拍照是一件美好的事物</p>
+  </header>
+
+  <!-- ===== 相片牆（照片由下方 JavaScript 自動產生，這裡不用手動加） ===== -->
+  <main id="gallery" class="gallery"></main>
+
+  <!-- 作品區與關於我之間的細分隔線 -->
+  <hr class="section-divider">
+
+  <!-- =====================================================================
+       👤 關於我（自我介紹）：直接修改下面的文字就好
+       - 大頭照：把 src="" 改成照片路徑，例如 src="images/me.jpg"
+       - 自我介紹：每一段文字用一組 <p> ... </p> 包起來，
+                   想多一段就複製一行 <p>...</p> 貼在下面
+       - IG 連結：把 href 裡的「你的帳號」換成自己的 IG 帳號；
+                  不需要的話，把整行 <a class="about-link"...>...</a> 刪掉即可
+       ===================================================================== -->
+  <section id="about" class="about">
+    <div class="about-card">
+      <div class="about-avatar">
+        <img src="images/myavatar.jpg" alt="幽靈小攝影大頭照">
+      </div>
+      <div class="about-body">
+        <div class="about-eyebrow">About</div>
+        <h2>關於我</h2>
+
+        <p>（大家好～ 我是幽靈  玩了三年Cos/10個月的攝影,喜歡拍照拍照,目前還是個香雞初學者,請多多包涵～</p>
+        <p>常出沒在高雄,台南 中部偶爾 </p>
+
+        <div class="about-links">
+          <a class="about-link" href="https://www.instagram.com/you_ling1007/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /homeView -->
+
+  <!-- =====================================================================
+       📷 拍照技巧畫面：點導覽列「拍照技巧」才會顯示（同一個網頁，不會開新視窗）
+       - 想改內容：直接改下面的文字
+       - 想加一張卡片：複製一整組 <article class="tip-card"> ... </article>
+       ===================================================================== -->
+  <section id="tipsView" class="tips" hidden>
+    <header class="hero tips-hero">
+      <div class="eyebrow">Camera Tips</div>
+      <h1>拍照技巧</h1>
+      <div class="divider"></div>
+      <p>用相機拍出好看的 Cosplay 照</p>
+    </header>
+
+    <nav class="tips-toc">
+      <a href="#tip-exposure">曝光三要素</a>
+      <a href="#tip-mode">拍攝模式</a>
+      <a href="#tip-focus">對焦</a>
+      <a href="#tip-wb">白平衡與測光</a>
+      <a href="#tip-light">光線</a>
+      <a href="#tip-compose">構圖</a>
+      <a href="#tip-lens">鏡頭焦段</a>
+      <a href="#tip-pose">引導姿勢</a>
+      <a href="#tip-manner">場次禮儀</a>
+      <a href="#tip-edit">後製</a>
+    </nav>
+
+    <div class="tips-list">
+      <article class="tip-card" id="tip-exposure">
+        <div class="tip-no">01</div>
+        <h2>曝光三要素：光圈、快門、ISO</h2>
+        <p>照片亮不亮，由這三個設定一起決定。改其中一個，另外兩個就要跟著調整。</p>
+        <ul>
+          <li><b>光圈（F 值）</b>：數字越小，進光越多、背景越模糊。拍人像常用 F1.8～F2.8；拍多人合照收到 F4～F5.6，大家才會都清楚。</li>
+          <li><b>快門速度</b>：決定畫面會不會糊。手持拍人至少 1/200 秒；角色在動、甩頭髮、揮道具時用 1/500 秒以上。</li>
+          <li><b>ISO</b>：感光度，越高越亮但雜訊越多。白天戶外 100～400，室內場館 800～3200 都很常見，寧可 ISO 高一點也不要拍糊。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-mode">
+        <div class="tip-no">02</div>
+        <h2>拍攝模式怎麼選</h2>
+        <ul>
+          <li><b>A／Av 光圈優先</b>：最推薦新手。自己決定光圈，相機幫你算快門。記得確認快門沒有掉到太慢。</li>
+          <li><b>M 手動 + 自動 ISO</b>：光圈、快門自己鎖定，亮度交給 ISO，室內場次很好用。</li>
+          <li><b>曝光補償（+/-）</b>：覺得整張太暗就往 + 調、太亮就往 - 調。拍白色衣服或白皮膚的 Coser，常常要 +0.3～+0.7。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-focus">
+        <div class="tip-no">03</div>
+        <h2>對焦：眼睛一定要清楚</h2>
+        <ul>
+          <li>開啟<b>眼部對焦（Eye AF）</b>，人像最重要的就是眼睛銳利。</li>
+          <li>對焦模式用 <b>AF-C／AI Servo 連續對焦</b>，人在動也能一直跟住。</li>
+          <li>大光圈（F1.4、F1.8）景深很淺，臉稍微前後移動就會失焦，多按幾張比較保險。</li>
+          <li>有人站在前面或背景很亂時，改用單點對焦，自己把點放在眼睛上。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-wb">
+        <div class="tip-no">04</div>
+        <h2>白平衡與測光</h2>
+        <ul>
+          <li>白平衡先用 <b>AWB 自動</b>就好；室內黃光太重時，可以改「白熾燈」或手動調色溫。</li>
+          <li>建議用 <b>RAW 格式</b>拍，顏色和亮度回家還能大幅調整。</li>
+          <li>逆光拍人時，測光可改成<b>點測光</b>測臉，臉才不會黑掉。</li>
+          <li>打開<b>高光警告（斑馬紋／閃爍）</b>，看到衣服或天空一直閃，就是過曝了。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-light">
+        <div class="tip-no">05</div>
+        <h2>光線：找對光比什麼都重要</h2>
+        <ul>
+          <li><b>正中午的大太陽</b>會讓眼窩、鼻子下面有很黑的影子，盡量帶 Coser 到樹蔭、屋簷下。</li>
+          <li><b>陰天、樹蔭</b>是天然柔光箱，皮膚最細緻。</li>
+          <li><b>逆光</b>（太陽在 Coser 後面）會讓頭髮發光，很有氛圍，記得幫臉補亮（曝光補償、反光板或閃燈）。</li>
+          <li><b>傍晚前一小時（黃金時刻）</b>光線最溫柔、顏色最漂亮。</li>
+          <li>室內場館的頂燈很硬，可以讓 Coser 微微抬頭面向光，或靠近窗邊拍。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-compose">
+        <div class="tip-no">06</div>
+        <h2>構圖</h2>
+        <ul>
+          <li><b>三分法</b>：把眼睛放在畫面上方三分之一的線上，比放正中間更有感覺。</li>
+          <li><b>視線前方留空間</b>：角色看哪邊，那一邊就留多一點空位。</li>
+          <li><b>不要切在關節</b>：手腕、膝蓋、腳踝剛好被畫面切到會很怪，往上或往下切一點。</li>
+          <li><b>注意背景</b>：避開路人、垃圾桶和頭上長出來的電線桿，往前走一步或換個角度通常就解決了。</li>
+          <li><b>換角度</b>：蹲低往上拍顯腿長、顯氣勢；從高處往下拍比較可愛。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-lens">
+        <div class="tip-no">07</div>
+        <h2>鏡頭焦段</h2>
+        <ul>
+          <li><b>24～35mm</b>：拍全身加場景，有故事感；太靠近臉會變形，別貼臉拍。</li>
+          <li><b>50mm</b>：最萬用，半身、全身都好拍，新手第一顆定焦推薦。</li>
+          <li><b>85mm</b>：經典人像焦段，臉型自然、背景好模糊，拍特寫很漂亮。</li>
+          <li><b>70-200mm</b>：可以離遠一點拍，背景壓縮很乾淨，適合人多的戶外場。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-pose">
+        <div class="tip-no">08</div>
+        <h2>引導姿勢</h2>
+        <ul>
+          <li>先和 Coser 聊聊角色個性和經典動作，照著角色的感覺去拍。</li>
+          <li>給<b>具體</b>指令：「下巴往下一點」「看左邊那棵樹」，比「自然一點」好懂很多。</li>
+          <li>讓手有事做：拿道具、撥頭髮、扶帽子，手就不會尷尬。</li>
+          <li>身體斜 45 度、重心放一隻腳，看起來比較修長。</li>
+          <li>拍到好的就把螢幕給 Coser 看，對方會更放得開。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-manner">
+        <div class="tip-no">09</div>
+        <h2>場次禮儀</h2>
+        <ul>
+          <li>拍之前一定要先問 Coser 可不可以拍，拍完說聲謝謝。</li>
+          <li>不要擋到通道，排隊拍攝時注意後面的人。</li>
+          <li>不拍低角度裙底、不拍對方不希望的角度。</li>
+          <li>想上傳或修圖前先問 Coser 的 IG，發文時標記對方。</li>
+          <li>答應給的照片要記得交，最好在約定時間內傳給對方。</li>
+        </ul>
+      </article>
+
+      <article class="tip-card" id="tip-edit">
+        <div class="tip-no">10</div>
+        <h2>後製小提醒</h2>
+        <ul>
+          <li>先調整體：曝光、白平衡、對比，再處理細節。</li>
+          <li>皮膚修飾適量就好，保留五官和質感，不要修到失真。</li>
+          <li>同一組照片用一樣的色調，放在作品集裡會更整齊。</li>
+          <li>匯出給網站用時，長邊 2000px 左右就很清楚，檔案也不會太大。</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="tips-back">
+      <a class="about-link" href="#gallery">← 回到作品</a>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> 幽靈小攝影 · 照片版權歸攝影師與 Coser 所有，請勿未經同意轉載
+  </footer>
+
+  <!-- ===== 燈箱 ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="關閉">&times;</button>
+    <button class="lb-btn lb-prev"  id="lbPrev"  aria-label="上一則作品">&#8249;</button>
+    <!-- 照片區：同一則作品有多張時，可在這裡左右切換（像 IG） -->
+    <div class="lb-stage" id="lbStage">
+      <img class="lightbox-img" id="lbImg" src="" alt="">
+      <button class="lb-slide lb-slide-prev" id="lbSlidePrev" aria-label="這則的上一張">&#8249;</button>
+      <button class="lb-slide lb-slide-next" id="lbSlideNext" aria-label="這則的下一張">&#8250;</button>
+    </div>
+    <div class="lb-dots" id="lbDots"></div>
+    <div class="lightbox-caption">
+      <div id="lbTitle"></div>
+      <div><a class="lb-coser" id="lbCoser" target="_blank" rel="noopener noreferrer"></a></div>
+      <div class="by" id="lbBy"></div>
+      <div class="count" id="lbCount"></div>
+    </div>
+    <button class="lb-btn lb-next"  id="lbNext"  aria-label="下一則作品">&#8250;</button>
+  </div>
+
+  <!-- 照片資料（新增／更換照片請改 Google 試算表或 photos.js）與網站功能 -->
+  <script src="photos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

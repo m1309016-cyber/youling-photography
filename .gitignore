@@ -1,0 +1,8 @@
+# 不上傳到網站的檔案
+backup-*/
+PLAN.md
+PLAN-REVIEW-LOG.md
+ai.py
+images/Instagram.html
+images/Instagram_files/
+images/MEITU_*
